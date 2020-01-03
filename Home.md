@@ -7,6 +7,7 @@ Architecture du workflow (tout les photo NEW et uniquement des NEW sont stocké 
 # But
 Accélérer le traitements des éléments dans les réorganisant/regroupant les photos et videos par Camera Model puis par groupe temporel (via un ecart TempsAdherence) dans des répertoires
 
+[Detail-des-actions-de-réorganisant-regroupant](https://github.com/maliciamrg/PhotoTri2/wiki/Detail-des-actions-de-r%C3%A9organisant-regroupant)
 
 # Paramètre
 `RepertoireNew` = répertoire nexus
