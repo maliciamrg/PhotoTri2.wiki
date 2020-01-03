@@ -11,6 +11,7 @@ Accélérer le traitements des éléments dans les réorganisant/regroupant les 
 
 # Paramètre
 `RepertoireNew` = répertoire nexus
+
 `TempsAdherence` = Ecart temporel d’adhésion
 
 # Exécution
