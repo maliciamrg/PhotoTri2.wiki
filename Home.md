@@ -9,7 +9,7 @@ en premier : Accélérer le traitements des éléments dans les réorganisant/re
 
 [Detail-des-actions-de-réorganisant-regroupant](https://github.com/maliciamrg/PhotoTri2/wiki/Detail-des-actions-de-r%C3%A9organisant-regroupant)
 
-👍 effectuer les tache de maintenance
+👍 effectuer [les taches de maintenance](https://github.com/maliciamrg/PhotoTri2/wiki/Les-taches-de-maintenance)
 
 # Paramètre
 `RepertoireNew` = répertoire nexus
